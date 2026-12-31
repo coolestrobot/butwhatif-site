@@ -31,11 +31,11 @@ window.ART = {
     bust(400, 385, 1.82, { ...THINK, ...armTo('you', 'R', 400, 385 + HEADY * 1.82, 1.82, 470, 668) }); },
   banner() { size(2048, 1152); night(2048, 1152); bokeh(2048, 700, 55, 5); skyline(2048, 830, 260); glowAt(1470, 560, 420, '150,110,255', 0.55); glowAt(760, 560, 620, '255,190,60', 0.14);
     // everything that matters sits inside x 406..1642, y 407..745
-    const px = 156, x = 450; logo(x, 624, px);
-    const line = "You're the hero. Things get weird."; X.font = `800 46px ${FONT}`; X.textAlign = 'left'; X.textBaseline = 'middle'; X.lineJoin = 'round'; X.lineWidth = 11; X.strokeStyle = C.ink; X.strokeText(line, x + 6, 672); X.fillStyle = C.white; X.fillText(line, x + 6, 672);
-    X.font = `900 32px ${FONT}`; const bw = X.measureText('SUBSCRIBE').width + 90; box(X, x + 6, 700, bw, 44, C.red, 22, 4, C.ink); X.fillStyle = '#fff'; X.textAlign = 'center'; X.fillText('SUBSCRIBE', x + 6 + bw / 2, 723);
+    const px = 140, x = 470; logo(x, 620, px);
+    const line = "You're the hero. Things get weird."; X.font = `800 46px ${FONT}`; X.textAlign = 'left'; X.textBaseline = 'middle'; X.lineJoin = 'round'; X.lineWidth = 11; X.strokeStyle = C.ink; X.strokeText(line, x + 6, 664); X.fillStyle = C.white; X.fillText(line, x + 6, 664);
+    X.font = `900 32px ${FONT}`; const bw = X.measureText('SUBSCRIBE').width + 90; box(X, x + 6, 690, bw, 44, C.red, 22, 4, C.ink); X.fillStyle = '#fff'; X.textAlign = 'center'; X.fillText('SUBSCRIBE', x + 6 + bw / 2, 713);
     // the hero: head inside the safe strip, body running off below
-    bust(1470, 598, 0.95, { yaw: -0.3, look: [-0.75, 0.1], mouth: 'happy', open: 1.08, browTilt: 0.1, armL: [-55, -128], armR: [10, -4] }); },
+    bust(1455, 548, 0.66, { yaw: -0.3, look: [-0.75, 0.1], mouth: 'happy', open: 1.08, browTilt: 0.1, armL: [-50, -140], armR: [10, -4] }); },
   safe() { window.ART.banner(); X.lineWidth = 3; X.strokeStyle = '#39ff88'; X.strokeRect(406, 407, 1236, 338); X.strokeStyle = '#ff5cf0'; X.strokeRect(0, 407, 2048, 338); },
   watermark() { size(150, 150); X.clearRect(0, 0, 150, 150); X.save(); X.beginPath(); X.arc(75, 75, 72, 0, 7); X.fillStyle = C.night2; X.fill(); X.clip(); bust(75, 82, 0.37, { yaw: 0, look: [0, 0], mouth: 'happy', open: 1.08 }); X.restore();
     X.beginPath(); X.arc(75, 75, 71, 0, 7); X.lineWidth = 6; X.strokeStyle = C.gold; X.stroke(); },
